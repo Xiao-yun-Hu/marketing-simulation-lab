@@ -3,68 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#070909">
   <title>E-commerce Market Research Report | Marketing Simulation Lab</title>
-  <meta name="description" content="Explore an independent smart-glasses study. See the alternatives buyers compare, the questions they raise and the decision an e-commerce team can test next.">
+  <meta name="description" content="See the competitors your buyers compare, what they praise and complain about, and where each website gets its visitors. Read two example reports and join the waitlist.">
   <link rel="canonical" href="https://mktsimlab.com/market-research/">
   <meta property="og:title" content="Market Research Report | Marketing Simulation Lab">
-  <meta property="og:description" content="Would shoppers choose a $599 pair of smart glasses for eye control? Read two excerpts from our independent Everysight study.">
+  <meta property="og:description" content="Competitor map, buyer feedback and traffic sources for your product. Two example reports inside.">
   <meta property="og:url" content="https://mktsimlab.com/market-research/">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="research.css">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="research.css?v=3">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="/"><span aria-hidden="true">⌁</span> Marketing Simulation Lab</a>
-    <nav aria-label="Product navigation"><a href="#example-report">Example report</a><a class="contact-link" href="/?request=maverick-report#leadForm">Request full report</a></nav>
-  </header>
-  <main>
-    <section class="hero wrap" aria-labelledby="product-title">
-      <div class="hero-copy">
-        <p class="kicker">E-commerce research</p>
-        <h1 id="product-title">Market Research <em>Report</em></h1>
-        <p class="intro">Start with one product. See what else shoppers could buy, what they say about those choices, and which decision your team should test next.</p>
-        <a class="button primary" href="#example-report">Read the example</a>
-      </div>
-      <aside class="case-cover" aria-label="Question from the example report">
-        <div class="cover-name">Everysight <span>Maverick AI Pro</span></div>
-        <div class="price"><span>$</span>599</div>
-        <p>Would eye control make a shopper choose these smart glasses?</p>
-        <div class="cover-footer"><span>Independent study</span><time datetime="2026-11-30">30 Nov 2026</time></div>
-      </aside>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/"><img src="images/mark.svg" alt="" width="30" height="30">Marketing Simulation Lab</a>
+      <nav aria-label="Product navigation"><a href="#reports">Example reports</a><a class="cta" href="#waitlist">Join the waitlist</a></nav>
+    </header>
+  </div>
+  <main class="wrap">
+    <section class="hero" id="waitlist">
+      <h1>Market Research Report</h1>
+      <p class="lead">Start with one product website. See who buyers compare you with, what they complain about, and where visitors come from.</p>
+      <form class="join" data-source="top">
+        <input type="email" name="email" placeholder="you@company.com" required aria-label="Your email">
+        <input class="hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit">Join the waitlist</button>
+      </form>
+      <p class="msg" role="status"></p>
+      <p class="hint">We are testing with a small group. Have an invite code? <a href="https://research.mktsimlab.com/">Start your report</a></p>
     </section>
-    <section id="example-report" class="sample" aria-labelledby="example-title">
-      <div class="wrap">
-        <div class="sample-heading">
-          <div><p class="kicker">Example report</p><h2 id="example-title">Inside the Maverick study</h2></div>
-          <p>Everysight announced its eye-controlled Pro at $599. We compared 10 competing models and grouped 109 summaries of public feedback into 12 themes to see what might matter at that price.</p>
-        </div>
-        <figure>
-          <div class="figure-copy"><h3>What else is on the shelf?</h3><p>Meta pairs its display with a wristband. RayNeo puts a display in both lenses. Comparing specific models makes it easier to see what a buyer would gain by choosing one over another.</p></div>
-          <div class="specimen">
-            <div class="source-label">Competitor shortlist <span>Excerpt</span></div>
-            <picture><source media="(max-width: 620px)" srcset="images/shelf-mobile.webp" width="676" height="470"><img src="images/shelf-desktop.webp" width="1214" height="488" alt="Two shortlist entries, Meta Ray-Ban Display and RayNeo X3 Pro, shown with their manufacturers' domains."></picture>
-          </div>
-        </figure>
-        <figure>
-          <div class="figure-copy"><h3>Where do buyers hesitate?</h3><p>Public comments raised questions about refunds, repairs and how well captions work. The matrix shows which products drew praise or complaints on each issue.</p></div>
-          <div class="specimen matrix">
-            <div class="source-label">Buyer feedback by theme <span>Excerpt</span></div>
-            <picture><source media="(max-width: 620px)" srcset="images/matrix-mobile.webp" width="652" height="506"><img src="images/matrix-desktop.webp" width="786" height="506" alt="Feedback matrix excerpt showing positive and negative mentions of purchase terms and captions across smart glasses."></picture>
-            <div class="reading-key">+ positive mentions &nbsp; / &nbsp; − negative mentions</div>
-          </div>
-        </figure>
-      </div>
+    <section class="card">
+      <p class="k">Competitor map</p>
+      <h2>Where each product sits</h2>
+      <div class="shot narrow"><a href="reports/headphones.html"><picture><source media="(max-width: 700px)" srcset="images/map-mobile.webp" width="804" height="698"><img src="images/map.webp" width="1640" height="1414" loading="lazy" alt="Positioning map of headphones by US price level and ease of packing."></picture></a></div>
     </section>
-    <section class="delivery wrap" aria-labelledby="full-title">
-      <div><p class="kicker">The full report</p><h2 id="full-title">From comparisons to a decision</h2></div>
-      <div class="delivery-copy">
-        <p>The full Maverick report compares positioning and prices, traces the buying journey, and identifies where competing brands show up in search and advertising. It closes with a proposed test of whether eye control would change a shopper’s choice at $599.</p>
-        <p>To read the full study, leave your details with the lab. You can also include a product you’d like us to research.</p>
-        <a class="button primary" href="/?request=maverick-report#leadForm">Request the full report</a>
-      </div>
+    <section class="card">
+      <p class="k">Buyer feedback</p>
+      <h2>What buyers praise and complain about</h2>
+      <div class="shot"><a href="reports/headphones.html"><picture><source media="(max-width: 700px)" srcset="images/feedback-mobile.webp" width="804" height="1076"><img src="images/feedback.webp" width="1644" height="1110" loading="lazy" alt="Heatmap of praise and complaints by theme for eight headphones."></picture></a></div>
+      <p class="key"><i></i>praise<i class="bad"></i>complaints</p>
+    </section>
+    <section class="card">
+      <p class="k">Traffic</p>
+      <h2>Where each website gets its visitors</h2>
+      <div class="shot"><a href="reports/smart-glasses.html"><picture><source media="(max-width: 700px)" srcset="images/traffic-mobile.webp" width="804" height="734"><img src="images/traffic.webp" width="1644" height="640" loading="lazy" alt="Website rank, visitor mix and ad platforms for three smart-glasses brands."></picture></a></div>
+    </section>
+    <h2 class="section" id="reports">Read a full example</h2>
+    <div class="reports">
+      <a class="card report" href="reports/headphones.html"><img src="images/map.webp" width="1640" height="1414" loading="lazy" alt=""><p class="k">Headphones</p><h2>Sennheiser MOMENTUM 4</h2><span class="go">Read the report &rarr;</span></a>
+      <a class="card report" href="reports/smart-glasses.html"><img src="images/map-glasses.webp" width="1640" height="1414" loading="lazy" alt=""><p class="k">Smart glasses</p><h2>Everysight Maverick AI</h2><span class="go">Read the report &rarr;</span></a>
+    </div>
+    <p class="note">Independent studies from public web pages and our own judgment. Not commissioned by these brands.</p>
+    <section class="again">
+      <h2>Want one for your product?</h2>
+      <form class="join" data-source="bottom">
+        <input type="email" name="email" placeholder="you@company.com" required aria-label="Your email">
+        <input class="hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit">Join the waitlist</button>
+      </form>
+      <p class="msg" role="status"></p>
     </section>
   </main>
-  <footer class="wrap"><a href="/">Marketing Simulation Lab</a><a href="/services/">Research services</a></footer>
+  <div class="wrap"><footer><a href="/">Marketing Simulation Lab</a><a href="/services/">Research services</a></footer></div>
+  <script>
+  document.querySelectorAll('form.join').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var b = f.querySelector('button'), m = f.nextElementSibling;
+      b.disabled = true; m.textContent = '';
+      fetch('https://research.mktsimlab.com/api/waitlist', {method: 'POST', headers: {'Content-Type': 'text/plain'},
+        body: JSON.stringify({email: f.email.value, company_site: f.company_site.value, source: f.dataset.source})})
+        .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error); }); })
+        .then(function () { f.style.display = 'none'; m.textContent = 'You are on the list. We will email you.'; })
+        .catch(function (x) { b.disabled = false; m.textContent = x.message && x.message.indexOf('fetch') < 0 ? x.message : 'Something went wrong. Please try again.'; });
+    });
+  });
+  </script>
 </body>
 </html>
