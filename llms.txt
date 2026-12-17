@@ -3,8 +3,8 @@
 > Marketing Simulation Lab builds synthetic consumer behavior simulation for e-commerce and product teams: diagnose buying friction, compare page and message changes, and prioritize which experiments are worth running in the real world. Simulation proposes; reality decides — this is a hypothesis-generation tool, not a replacement for human consumer research.
 
 ## Core pages
-- [Competitive Analysis Report](https://mktsimlab.com/market-research/): Starting from one product website, the competitors buyers compare, their feedback, prices and traffic sources.
-- [Market Landscape Report](https://mktsimlab.com/market-landscape/): One niche product category mapped end to end, with a public sample on AI ball-machine robots.
+- [Competitive Analysis Report](https://mktsimlab.com/market-research/): AI-driven competitive intelligence from one product website: the competitors buyers compare, their feedback, prices and traffic sources. Examples: Sennheiser MOMENTUM 4 Wireless headphones (compared with Sony WH-1000XM6, Bose QuietComfort Ultra, Apple AirPods Max 2 and others); Everysight Maverick AI AR smart glasses (compared with Meta Ray-Ban Display, Even Realities G2, RayNeo X3 Pro and others).
+- [Market Landscape Report](https://mktsimlab.com/market-landscape/): AI-driven market landscape analysis of one niche product category, with a public sample on AI tennis ball machine robots. Brands covered: Pongbot, Acemate, Tenniix, Tennibot, Aceii and Lumistar.
 - [What we do](https://mktsimlab.com/services/): Research-stage synthetic consumer simulation for e-commerce pages, intended users, limitations and contact.
 - [Home](https://mktsimlab.com/): What Marketing Simulation Lab is, who it's for, and the discover/simulate/validate approach.
 - [About the lab](https://mktsimlab.com/overview/): A text-first overview of the service, research and known limitations.
