@@ -42,6 +42,11 @@ User-agent: meta-webindexer
 Allow: /
 Disallow: /go/
 
+# --- Gemini grounding and training: allowed (owner decision, 2026-12-17) ---
+User-agent: Google-Extended
+Allow: /
+Disallow: /go/
+
 # --- Model-training crawlers: disallowed by default ---
 # This site is optimized to be discoverable and citable in live AI answers.
 # We have not separately decided to opt this content into model-training
@@ -54,9 +59,6 @@ User-agent: ClaudeBot
 Disallow: /
 
 User-agent: CCBot
-Disallow: /
-
-User-agent: Google-Extended
 Disallow: /
 
 User-agent: Applebot-Extended
