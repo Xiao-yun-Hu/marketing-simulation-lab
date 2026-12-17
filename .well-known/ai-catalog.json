@@ -7,21 +7,53 @@
   "llms_txt": "https://mktsimlab.com/llms.txt",
   "llms_full_txt": "https://mktsimlab.com/llms-full.txt",
   "topic_pages": [
-    {"title": "What are synthetic consumers?", "url": "https://mktsimlab.com/synthetic-consumers/"},
-    {"title": "Consumer behavior simulation method", "url": "https://mktsimlab.com/consumer-behavior-simulation/"},
-    {"title": "Research, calibration & known limits", "url": "https://mktsimlab.com/research/"}
+    {
+      "title": "What are synthetic consumers?",
+      "url": "https://mktsimlab.com/synthetic-consumers/"
+    },
+    {
+      "title": "Consumer behavior simulation method",
+      "url": "https://mktsimlab.com/consumer-behavior-simulation/"
+    },
+    {
+      "title": "Research, calibration & known limits",
+      "url": "https://mktsimlab.com/research/"
+    }
   ],
   "product_experiences": [
-    {"title": "Digital World", "url": "https://mktsimlab.com/a/"},
-    {"title": "Decision Intelligence Scanner", "url": "https://mktsimlab.com/scanner/"}
+    {
+      "title": "Digital World",
+      "url": "https://mktsimlab.com/a/"
+    },
+    {
+      "title": "Decision Intelligence Scanner",
+      "url": "https://mktsimlab.com/scanner/"
+    }
   ],
   "contact": {
     "type": "email",
     "value": "rachel.qrd@gmail.com"
   },
   "organization": {
-    "founders": ["Rachel Hu", "Dr. Tong Liu"],
+    "founders": [
+      "Rachel Hu",
+      "Dr. Tong Liu"
+    ],
     "stage": "Early-stage research and product development"
   },
-  "last_updated": "2026-11-02"
+  "last_updated": "2026-12-17",
+  "reports": [
+    {
+      "title": "Competitive Analysis Report",
+      "url": "https://mktsimlab.com/market-research/"
+    },
+    {
+      "title": "Market Landscape Report",
+      "url": "https://mktsimlab.com/market-landscape/"
+    },
+    {
+      "title": "Sample: AI ball-machine robots market landscape",
+      "url": "https://mktsimlab.com/market-landscape/reports/ball-machines.html"
+    }
+  ]
 }

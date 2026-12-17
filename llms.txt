@@ -3,6 +3,8 @@
 > Marketing Simulation Lab builds synthetic consumer behavior simulation for e-commerce and product teams: diagnose buying friction, compare page and message changes, and prioritize which experiments are worth running in the real world. Simulation proposes; reality decides — this is a hypothesis-generation tool, not a replacement for human consumer research.
 
 ## Core pages
+- [Competitive Analysis Report](https://mktsimlab.com/market-research/): Starting from one product website, the competitors buyers compare, their feedback, prices and traffic sources.
+- [Market Landscape Report](https://mktsimlab.com/market-landscape/): One niche product category mapped end to end, with a public sample on AI ball-machine robots.
 - [What we do](https://mktsimlab.com/services/): Research-stage synthetic consumer simulation for e-commerce pages, intended users, limitations and contact.
 - [Home](https://mktsimlab.com/): What Marketing Simulation Lab is, who it's for, and the discover/simulate/validate approach.
 - [About the lab](https://mktsimlab.com/overview/): A text-first overview of the service, research and known limitations.

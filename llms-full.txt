@@ -65,6 +65,20 @@ Where simulation should not be trusted alone: final launch or budget decisions; 
 
 ---
 
+## Competitive Analysis Report — https://mktsimlab.com/market-research/
+
+A report that starts from one product website: the products buyers compare it with, what they praise and complain about, what each costs and where each website gets its visitors. Built from public web pages and our own judgment. Currently tested with a small group (invite code or waitlist). Public examples: https://mktsimlab.com/market-research/reports/headphones.html and https://mktsimlab.com/market-research/reports/smart-glasses.html
+
+## Market Landscape Report — https://mktsimlab.com/market-landscape/
+
+One niche product category mapped end to end: brands, funding, products and prices, how they win buyers, what buyers say and where the category is heading. Figures are tagged observed, reported, company claim or our estimate. Independent; not commissioned by the brands described.
+
+### Sample: AI ball-machine robots (December 2026) — https://mktsimlab.com/market-landscape/reports/ball-machines.html
+
+- AI ball-machine brands went from one to six between October 2024 and April 2026.
+- Five Kickstarter campaigns took about $10.8M in pledges (pledges, not revenue); press reports put 2026 funding rounds at about $100M.
+- We found no machine that moves or rallies back for under $1,999 (December 2026 selling prices).
+
 ## Contact & status
 
 Contact: rachel.qrd@gmail.com (also reachable via the contact forms on the Digital World and Decision Intelligence Scanner pages).
